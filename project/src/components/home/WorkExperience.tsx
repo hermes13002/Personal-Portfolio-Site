@@ -23,7 +23,7 @@ const WorkExperience: React.FC = () => {
             Work Experience
           </h2>
           <p className="text-xl font-ubuntu text-gray-400 max-w-2xl mx-auto">
-            A journey through my professional experience building innovative mobile applications.
+            A journey through my professional experience building innovative mobile applications and AI/ML solutions.
           </p>
         </div>
 

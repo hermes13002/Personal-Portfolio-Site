@@ -63,7 +63,7 @@ export const projects: Project[] = [
     category: 'flutter',
     technologies: ['Flutter', 'Dart', 'TTS'],
     image: 'https://images.pexels.com/photos/1118873/pexels-photo-1118873.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
-    github: 'hhttps://hermes13002.github.io/Trange-app/',
+    github: 'https://hermes13002.github.io/Trange-app/',
     // demo: 'https://example.com',
     featured: false,
   },
@@ -100,14 +100,14 @@ export const projects: Project[] = [
   },
   {
     id: 'apwen-lasu-website',
-    title: 'APWEN LASU Website',
+    title: 'APWEN-LASU Career Summit 2.0 Website',
     description:
-      "Official site for APWEN LASU's flagship event — a career-accelerating program that connects young African women in tech with mentorship, industry networks, and opportunities to pitch ideas to recruiters and partners.",
+      'Official platform for the APWEN-LASU Career & Innovation Summit 2.0 Pitch Competition ("Building Engineers For Impact, Wealth & Innovation"). Features an interactive 3D Three.js/Vanta hero, glassmorphic dark UI, 5 competition tracks, 4-stage timeline, 100-point judging rubric, event gallery, and a 3-step team registration portal with auto-saved drafts and Google Apps Script integration.',
     category: 'web',
-    technologies: ['HTML', 'CSS', 'TypeScript', 'JavaScript'],
+    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Three.js', 'Vite', 'Google Apps Script'],
     image: '/apwen.png',
     github: 'https://github.com/hermes13002/APWEN-Pitch-Deck-Website',
-    demo: 'https://apwen-pitch-deck-website.onrender.com/',
+    demo: 'https://apwenlasu.site/',
     featured: true,
   },
   {
