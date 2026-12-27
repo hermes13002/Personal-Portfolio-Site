@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-paper text-ink dark:bg-coal dark:text-paper font-sans transition-colors duration-200;
+  }
+}
+
+/* Subtle techy dot-grid background */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(11, 11, 13, 0.14) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.dark .bg-dot-grid {
+  background-image: radial-gradient(rgba(74, 222, 128, 0.16) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Reusable Neubrutalist tactile card & button utilities */
+@layer components {
+  .nb-card {
+    @apply bg-surface dark:bg-cardDark border-2 border-ink dark:border-paper/80 shadow-brutal dark:shadow-brutal-dark transition-all duration-150;
+  }
+
+  .nb-card-interactive {
+    @apply nb-card hover:-translate-x-1 hover:-translate-y-1 hover:shadow-brutal-lg dark:hover:shadow-brutal-dark-lg active:translate-x-1 active:translate-y-1 active:shadow-none;
+  }
+
+  .nb-btn {
+    @apply inline-flex items-center justify-center gap-2 font-mono font-semibold text-sm border-2 border-ink dark:border-paper/90 shadow-brutal-sm dark:shadow-brutal-dark-sm transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-brutal dark:hover:shadow-brutal-dark active:translate-x-0.5 active:translate-y-0.5 active:shadow-none cursor-pointer select-none;
+  }
+
+  .nb-btn-primary {
+    @apply nb-btn bg-acid text-ink hover:bg-acid-bright;
+  }
+
+  .nb-btn-secondary {
+    @apply nb-btn bg-surface dark:bg-cardDark text-ink dark:text-paper hover:bg-acid-soft dark:hover:bg-acid/20;
+  }
+
+  .nb-tag {
+    @apply inline-flex items-center font-mono text-xs font-medium px-2.5 py-1 border-2 border-ink dark:border-paper/70 bg-paper dark:bg-coal text-ink dark:text-paper;
+  }
+}
+
+/* Custom thin scrollbar for internal slide overflow */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #22c55e;
+  border: 1px solid #0b0b0d;
+}
