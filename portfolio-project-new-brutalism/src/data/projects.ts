@@ -2,6 +2,44 @@ import { Project } from '../types';
 
 export const projects: Project[] = [
   {
+    id: 'ecs-ai',
+    title: 'Electronic Circuit Simulator AI',
+    shortSummary: 'Autonomous AI circuit designer & SPICE simulator powered by Gemini 2.5 Pro & Flutter.',
+    description:
+      'Google Cloud Rapid Agent Hackathon submission built with MongoDB. Features a custom 60fps Flutter schematic canvas, a Python FastAPI + Ngspice simulation backend, and a Gemini 2.5 Pro co-pilot grounded via a FastMCP MongoDB server.',
+    category: 'ai-ml',
+    technologies: ['Flutter', 'Gemini 2.5 Pro', 'FastAPI', 'MongoDB MCP', 'Ngspice'],
+    image: '/ecs_ai.png',
+    github: 'https://github.com/hermes13002/ecs_rapid_agent_hackathon',
+    demo: 'https://ecs-ai-4205a.web.app/',
+    featured: true,
+  },
+  {
+    id: 'omni-link',
+    title: 'OmniLink',
+    shortSummary: 'Cross-platform digital workspace unifying file storage, tagging & instant sharing.',
+    description:
+      'A monorepo digital workspace with a Python FastAPI + PostgreSQL + Redis + GCS backend, Flutter mobile/web client, Flutter admin portal, and React landing page.',
+    category: 'flutter',
+    technologies: ['Flutter', 'FastAPI', 'PostgreSQL', 'Redis', 'React'],
+    image: 'https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
+    github: 'https://github.com/hermes13002/omni_link',
+    demo: 'https://www.omnilink.sbs',
+    featured: true,
+  },
+  {
+    id: 'clickup-dock',
+    title: 'ClickUp Dock',
+    shortSummary: 'VS Code extension to manage ClickUp tasks & send weekly reports without leaving your IDE.',
+    description:
+      'A TypeScript VS Code extension that brings your ClickUp board into the Activity Bar—update custom task statuses on the fly, auto-refresh in the background, and draft/post weekly reports straight to ClickUp.',
+    category: 'web',
+    technologies: ['TypeScript', 'VS Code API', 'ClickUp API'],
+    image: 'https://images.pexels.com/photos/1181271/pexels-photo-1181271.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2',
+    github: 'https://github.com/hermes13002/Clickup-dock',
+    featured: false,
+  },
+  {
     id: 'tech-law-app',
     title: 'Tech Law App',
     shortSummary: 'AI legal study buddy built with Flutter, Dart Shelf & Groq LLMs.',
