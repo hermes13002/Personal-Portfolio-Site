@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { MapPin, GraduationCap, Award, Mail, Briefcase, Camera } from 'lucide-react';
+import { MapPin, GraduationCap, Award, Mail, Briefcase } from 'lucide-react';
 import { experiences } from '../data/experience';
 
 interface AboutPageProps {
@@ -19,15 +19,13 @@ const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           className="lg:col-span-4"
         >
           <div className="nb-card p-6 sticky top-24 space-y-5">
-            {/* Photo placeholder */}
-            <div className="aspect-square w-full bg-paper dark:bg-coal border-2 border-dashed border-ink dark:border-paper/70 flex flex-col items-center justify-center p-4 text-center">
-              <div className="w-16 h-16 rounded-full bg-acid border-2 border-ink shadow-brutal-sm flex items-center justify-center mb-2">
-                <Camera size={26} className="text-ink" />
-              </div>
-              <p className="font-display font-bold text-base">Photo Placeholder</p>
-              <p className="font-mono text-[11px] text-ink/60 dark:text-paper/60">
-                Swap with your photo
-              </p>
+            {/* Framed profile photo */}
+            <div className="aspect-[4/5] w-full bg-acid border-2 border-ink dark:border-paper/80 shadow-brutal-sm dark:shadow-brutal-dark-sm overflow-hidden flex items-end justify-center pt-3">
+              <img
+                src="/profile.png"
+                alt="Ayoigbala Soares"
+                className="w-full h-full object-contain object-bottom select-none"
+              />
             </div>
 
             <div>

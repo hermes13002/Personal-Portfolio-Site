@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Github, Linkedin, Terminal, Camera } from 'lucide-react';
+import { ArrowRight, Github, Linkedin, Terminal } from 'lucide-react';
 
 interface HeroSectionProps {
   onNextSection: () => void;
@@ -103,7 +103,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onNextSection, onNavigate }) 
           </motion.div>
         </div>
 
-        {/* Right: Rolling-in Photo Placeholder */}
+        {/* Right: Rolling-in Profile Card */}
         <div className="lg:col-span-5 flex justify-center lg:justify-end">
           <motion.div
             initial={{ opacity: 0, x: 90, rotate: 160, scale: 0.8 }}
@@ -121,30 +121,17 @@ const HeroSection: React.FC<HeroSectionProps> = ({ onNextSection, onNavigate }) 
             <div className="flex items-center justify-between pb-3 mb-3 border-b-2 border-ink dark:border-paper/70 font-mono text-xs">
               <span className="font-bold flex items-center gap-1.5">
                 <span className="w-2.5 h-2.5 rounded-full bg-acid border border-ink inline-block" />
-                avatar_placeholder.tsx
+                profile.png
               </span>
-              <span className="text-ink/50 dark:text-paper/50">1:1</span>
+              <span className="text-ink/50 dark:text-paper/50">4:5</span>
             </div>
 
-            {/*
-              TODO: Replace this placeholder block with your real photo when ready!
-              Example:
+            <div className="aspect-[4/5] w-full bg-paper dark:bg-coal bg-dot-grid border-2 border-ink dark:border-paper/80 relative overflow-hidden flex items-end justify-center pt-3">
               <img
-                src="/your-photo.jpg"
+                src="/profile.png"
                 alt="Ayoigbala Soares"
-                className="w-full aspect-square object-cover border-2 border-ink dark:border-paper/80"
+                className="w-full h-full object-contain object-bottom relative z-10 select-none dark:drop-shadow-[0_0_20px_rgba(74,222,128,0.28)]"
               />
-            */}
-            <div className="aspect-square w-full bg-paper dark:bg-coal border-2 border-dashed border-ink dark:border-paper/70 flex flex-col items-center justify-center p-6 text-center relative overflow-hidden">
-              <div className="w-20 h-20 rounded-full bg-acid border-2 border-ink shadow-brutal-sm flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
-                <Camera size={32} className="text-ink" />
-              </div>
-              <p className="font-display font-bold text-lg text-ink dark:text-paper">
-                Photo Placeholder
-              </p>
-              <p className="font-mono text-xs text-ink/60 dark:text-paper/60 mt-1">
-                Drop your photo in <code className="text-acid-deep dark:text-acid font-bold">/public</code>
-              </p>
             </div>
 
             <div className="mt-3 flex items-center justify-between font-mono text-xs">
